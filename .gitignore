@@ -11,6 +11,8 @@ uploads/
 *.db-wal
 *.db-shm
 *.log
+*.tsbuildinfo
+next-env.d.ts
 .DS_Store
 Thumbs.db
 coverage/
